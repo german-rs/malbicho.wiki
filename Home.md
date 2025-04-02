@@ -1,5 +1,3 @@
-Welcome to the malbicho wiki!
-
 Técnicas de Cifrado en Ransomware
 
 ### Métodos de Cifrado en Ransomware
