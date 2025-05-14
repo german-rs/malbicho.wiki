@@ -48,7 +48,7 @@ Tabla 1: Cronología de Rootkits Notables
    * **Bootkits:** Estos rootkits infectan el proceso de arranque de un ordenador, atacando el Registro de Arranque Maestro (MBR) o el firmware Unified Extensible Firmware Interface (UEFI).[1] Se cargan antes que el sistema operativo, obteniendo control desde el principio.  
    * **Rootkits de hardware o firmware:** Estos rootkits infectan discos duros, routers, BIOS o firmware UEFI de un equipo.[2] Son difíciles de detectar porque residen fuera del sistema operativo.  
    * **Rootkits virtuales:** Estos rootkits hacen funcionar el sistema operativo original en una máquina virtual para interceptar las acciones con el hardware.[2] Son quizás los más difíciles de detectar.  
-   * **Rootkits de memoria:** Estos rootkits se ocultan en la RAM del dispositivo y utilizan los recursos del sistema para realizar acciones maliciosas en segundo plano.8 Desaparecen cuando se reinicia el sistema.  
+   * **Rootkits de memoria:** Estos rootkits se ocultan en la RAM del dispositivo y utilizan los recursos del sistema para realizar acciones maliciosas en segundo plano.[8] Desaparecen cuando se reinicia el sistema.  
    * **Rootkits híbridos:** Combinan componentes en el nivel de usuario y en el kernel.[1]
 
 Tabla 2: Tipos de Rootkits y sus Características
